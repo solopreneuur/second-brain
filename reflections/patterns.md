@@ -168,6 +168,8 @@ Suggested 2026-10-18 (five weeks before Vietnam); #10–13 added 2026-11-01. Rec
 
 - **2026-12-05 — corrected (chat):** a friend suggested "maybe videos is just not for me" after he said he didn't like influencer content; his question: "do I actually like making videos and will I ever get good at them and is 1 year sufficient". Then corrected the read that the kind he enjoys flopped: "I've gone viral 3 times now, one full full original one copy format but my voice and one pretty heavy finessed." The reflections barely record these (only "another big video... almost 20k views" 2026-03-01 and "one of them mini popped off" 2026-11-01), and on 11-26 he wrote "I just fucking suck at making viral videos right now". Lesson for reads, again: content wins are under-recorded in the reflections; ask before concluding from absence.
 
+- **2026-12-05 — his answer (chat):** of the three viral videos he most enjoyed making the fully original one ("Ofc yes") and also liked the adapted one ("the hip hop to entrepreneur arc one"). Calls the original "kind of luck cause some people got mad I was talking about Japan"; it was "travel and fully one off but a story telling one". Both enjoyed hits are story / arc shaped; the heavy-finesse hit was not named as enjoyed. Bears on hypothesis 8 and action #3.
+
 ## Faded or resolved
 
 - Office "yapping" as a time sink — faded after the NYC move (2026-01).
