@@ -166,6 +166,8 @@ Suggested 2026-10-18 (five weeks before Vietnam); #10–13 added 2026-11-01. Rec
 
 - **2026-12-05 — mid-trip (chat):** "I feel more uncertain in this trip and have less clarity than I did before"; wants to "sit down and be back in NYC to think about content and business and everything the future"; says he is having fun ("not like I'm in some depressed shit") alongside "lack of satisfaction many moments".
 
+- **2026-12-05 — corrected (chat):** a friend suggested "maybe videos is just not for me" after he said he didn't like influencer content; his question: "do I actually like making videos and will I ever get good at them and is 1 year sufficient". Then corrected the read that the kind he enjoys flopped: "I've gone viral 3 times now, one full full original one copy format but my voice and one pretty heavy finessed." The reflections barely record these (only "another big video... almost 20k views" 2026-03-01 and "one of them mini popped off" 2026-11-01), and on 11-26 he wrote "I just fucking suck at making viral videos right now". Lesson for reads, again: content wins are under-recorded in the reflections; ask before concluding from absence.
+
 ## Faded or resolved
 
 - Office "yapping" as a time sink — faded after the NYC move (2026-01).
