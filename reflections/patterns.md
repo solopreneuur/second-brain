@@ -181,6 +181,7 @@ Suggested 2026-10-18 (five weeks before Vietnam); #10–13 added 2026-11-01. Rec
 - **2026-12-21 — his calls (chat):** prototype comes first ("yes I'm gonna do the prototype first"); the meetup does not need to be small ("if it blows up that goes into many small events I CAN do"); event logistics are his and easy ("don't worry about the event... you stay on the context and strategy side"). Don't advise on event logistics unless he asks.
 - **2026-12-21 — chat, 2pm:** a day after the idea: "I feel a little mental friction with this whole thing. Like I guess scared to commit? Maybe I won't like it? Maybe that's subconscious I have a weird feeling kind of rn." Named as it happened, in words (compare the 12-15 confirmed pattern, where the feeling registers late). Asked which fear it was closest to: "opportunity cost of pursuing and maybe some self doubt w the designing but it's fine."
 - **2026-12-21 — evening (chat):** leaning toward the overcoat as the first piece: "it's the boldest craziest thing but also looks the best and people love busting those out in fall early winter." Not yet final.
+- **2026-12-21 — evening, cont.:** first piece described by him as going-out wear ("A date, a bar, out, any social activity anywhere you dress nice"), tee underneath. Then: "do i stick w this fall narrative or just build a cooler overshirt type thing for the summer. It is nice cause it's a bit wacky." (Same day as the 2pm friction; the safer version appears five hours later.)
 
 ## Faded or resolved
 
