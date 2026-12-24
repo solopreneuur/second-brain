@@ -47,6 +47,8 @@ Newest at the bottom. Quotes are my own words from the session.
 - My scattered notes were sorted into the folder by meaning, every line. New categories: thesis, people, parked, content, in person. `raw/2026-12-24-where-each-line-went.md` shows where each line landed.
 - Notes added the same day: unit economics is important and "will need to do this"; pop-ups and selling in person are "a way to get FAST market data, summer activity"; "should probably write the business plan at some point"; Shopify MCP for the business agent.
 
+- Advisors I am going after: the Tommy Hilfiger creative director for design, my friend's mom (CPO at C&A) for the product and inventory side, and a marketing advisor, with Sara Blakely as the one to "gun hard for". "These arent team they are advisors." New lead the same day: Jayden Kang can connect me to an LA designer who worked for Ye directly; "im even willing to fly to la to meet this guy".
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

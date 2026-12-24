@@ -29,6 +29,15 @@ Notes:
 - The Japan line implies a sourcing trip to Japan. That trip is not in the plan. The cloth is probably Japanese, so it could become real.
 - B-roll starts in January: the showroom, the sample room, the fittings. Shoot it even before deciding how to use it.
 
+## The people around the brand
+
+- "How I got a billionaire to be my advisor." The advisors and the route to them are content in themselves: the Sara Blakely pitch, the C&A connection, the trip to LA to meet a designer who worked for Ye.
+
+Notes:
+
+- The story only exists once it happens, so film the attempt as it goes: the note being written, the sample being packed, the flight.
+- It needs their yes before it is posted. People at that level say no fast to being surprised on camera or in a title.
+
 ## Heat hooks
 
 - Use global warming stats as the hook, then go into the problem.

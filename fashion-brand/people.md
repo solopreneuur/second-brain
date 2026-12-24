@@ -38,6 +38,8 @@ Sara Blakely: "will gun hard for her".
 | Who | My note | Status |
 |---|---|---|
 | Tommy Hilfiger creative director | Talk to | Not contacted |
+| Jayden Kang | Knows a designer in LA who worked for Ye directly. Said he can connect me | Offered the intro, 24 Dec |
+| The LA designer who worked for Ye directly | Through Jayden Kang. "Start of seeds going into that world." He would know people. I am willing to fly to LA to meet him | Intro offered, not made yet |
 | Cray Stevenson | Ricky's friend who runs a clothing brand. Get connected. I have the number | Not contacted |
 | High school friend's mom | CPO at C&A, the European clothing brand. Possible advisor | Contacted. In progress of getting connected |
 | Ez | Starting a fashion brand too. Talk to him | Texted 24 Dec |
@@ -77,11 +79,22 @@ Sara Blakely: "will gun hard for her".
 - I am only one step removed from Sara Blakely.
 - She clearly cares about new-generation entrepreneurs.
 - So mailing samples is a start.
-- Keep replying to Eileen's stories now and then. She may be able to connect me directly.
+- Keep replying to Eileen's stories now and then. She may be able to connect me directly. See if I can get connected through her.
+
+How to pitch her (my note, 24 Dec):
+
+- Pitch in her language.
+- Set my story against her story: a founder who is the customer, an outsider with no fashion background, a counterintuitive product people do not believe until they try it, sold by showing it.
+- The mailed sample is the demonstration.
+- Have the note written before the prototype exists, so it goes out the week the sample is right.
 
 Priority: high. I will gun hard for her. She is the best fit for the marketing seat: she built a category on story and demonstration with almost no ad budget.
 
 Why it matters: Spanx is the closest parallel in the brand study. See `brand/positioning.md` and `brand-study/brands/spanx.md`. Samples only exist after the prototype, so this waits until then.
+
+## These people are also content
+
+My note: people like this can be great content too, like "how I got a billionaire to be my advisor". Filed as an idea in `content/ideas.md`.
 
 ## Money and advice
 
