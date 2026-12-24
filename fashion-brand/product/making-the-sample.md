@@ -65,6 +65,34 @@ Also worth a look, contact details on their CFDA pages: Stealth Labs (jackets, m
 
 Source: cfda.com/production-directory.
 
+### The email (send Monday 28 Dec, morning)
+
+Subject: Men's unlined jacket: pattern and first sample, January
+
+> Hi,
+>
+> I'm starting a menswear brand in New York and I'm looking for a shop to make the pattern and first sample of one piece: an unlined, unstructured men's jacket in a chore coat shape, in a woven cloth.
+>
+> I can bring a reference garment, a front and back sketch, my measurements and fit notes, and fabric swatches. I'd like to meet in the first or second week of January.
+>
+> A few questions:
+>
+> 1. Do you make men's jackets, and could I see examples?
+> 2. Do you do both the pattern and the sample in-house?
+> 3. What should I bring to the first meeting?
+> 4. What do you charge for the pattern and for the sample, and how long does each take?
+> 5. Can I supply my own fabric?
+> 6. Do I own the pattern when it's finished?
+> 7. What is your earliest opening in January?
+>
+> This is one style to start, with a small first run of 50 to 150 pieces to follow if the sample is right.
+>
+> Thanks,
+> Huzaifa
+> [phone]
+
+Log each reply here: who answered, price, timing, earliest slot.
+
 ## Fabric sourcing in New York
 
 - **Stylem New York showroom:** a Japanese fabric company. Latest collection on display, samples available for pick-up, reservation required. Best lead. 31 West 34th Street, Suite 8028. 646-668-5680. Hours 9 to 6. Its US site also sells in-stock cloth by the cut, 1 to 30 yards, which covers sample yardage. (us.stylemfabrics.com, checked 24 Dec 2026)
