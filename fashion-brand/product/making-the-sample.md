@@ -49,9 +49,25 @@ Timing: four to eight weeks if the fabric arrives quickly. Fabric is the slow pa
 
 Where to find them: the CFDA production directory lists Garment District pattern services and sample rooms that take menswear.
 
+## Shortlist to email (found 24 Dec 2026)
+
+From the CFDA production directory. Listings are written by the companies themselves, so treat fit as unconfirmed until they reply. All list both pattern making and sample making.
+
+| Shop | Why it is on the list | Contact |
+|---|---|---|
+| Y&J Pattern Inc. | Lists unconstructed jackets, men's, designer price points. Pattern, grading, sampling and production under one roof | 222 West 37th St. 212-279-8900. ynjpattern@gmail.com |
+| Pattern Making Studio (Denis Serour) | Pattern development for women's and men's wear. Takes 1 to 10 piece prototypes | 257 West 38th St. 646-342-8472. patternmakingstudio@gmail.com |
+| NY Fashion Lab | One-stop: design consulting, pattern, sample, production. Lists unconstructed jackets, outerwear, men's | 254 West 35th St, 17th floor. 212-704-0222. info@nyfashionlaboratory.com |
+| David Wolfson Associates | Sample and production house, 25 years. Lists menswear, better to designer price points | wolfson260@gmail.com |
+| Brooklyn Garment Factory | In Brooklyn. Custom sample making. Lists coats, outerwear, unconstructed jackets | factory@brooklyngarmentfactory.com |
+
+Also worth a look, contact details on their CFDA pages: Stealth Labs (jackets, men's, 1 to 10 prototypes), Artsline Studio (high-end men's and women's, 30 years), Stitch Luxe (menswear patterns and samples, 1 to 10 prototypes).
+
+Source: cfda.com/production-directory.
+
 ## Fabric sourcing in New York
 
-- **Stylem New York showroom:** a Japanese fabric company. Latest collection on display, samples available for pick-up, reservation required. Best lead.
+- **Stylem New York showroom:** a Japanese fabric company. Latest collection on display, samples available for pick-up, reservation required. Best lead. 31 West 34th Street, Suite 8028. 646-668-5680. Hours 9 to 6. Its US site also sells in-stock cloth by the cut, 1 to 30 yards, which covers sample yardage. (us.stylemfabrics.com, checked 24 Dec 2026)
 - **Garment District stores** (Mood and others): carry imports, cut swatches at the counter.
 - **Texworld NYC:** trade show where Japanese mills exhibit. Check whether one falls in January.
 - Very specific cloths (Toray Dot Air, Solotex blends) may need the mill's agent by email.

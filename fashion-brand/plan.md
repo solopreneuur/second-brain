@@ -2,6 +2,16 @@
 
 Last updated: 24 Dec 2026. I have about seven free days, then it is a sprint to summer.
 
+## Right now (my call, 24 Dec)
+
+"Theres a shit ton of stuff going on." Highest return for me before I fly to Chicago:
+
+1. Pick out and email the pattern makers. Shortlist and contacts are in `product/making-the-sample.md`.
+2. Pick the fabric shops. "This is the easiest." Stylem needs a reservation.
+3. Finish the two books.
+
+Order: send the emails first, because replies are slow over the holidays. Then read.
+
 ## Calendar, counted back from when men shop
 
 | When | What has to be true |
