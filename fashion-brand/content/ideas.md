@@ -31,11 +31,13 @@ Notes:
 
 ## The people around the brand
 
+- "How I got the CPO of a 40 billion dollar business to be my advisor." (The C&A connection.)
 - "How I got a billionaire to be my advisor." The advisors and the route to them are content in themselves: the Sara Blakely pitch, the C&A connection, the trip to LA to meet a designer who worked for Ye.
 
 Notes:
 
 - The story only exists once it happens, so film the attempt as it goes: the note being written, the sample being packed, the flight. That includes the Atlanta idea: flying there to meet Sara Blakely in person (`people.md`).
+- Check the number before it goes in a title. C&A is privately held and does not publish its sales. The outside estimates found on 24 Dec 2026 put it at roughly $5.5 to $8 billion a year (weak sources: company-data sites). Nothing found supports $40 billion. Ask her what figure is right, or use a claim that cannot be wrong, such as the store count.
 - It needs their yes before it is posted. People at that level say no fast to being surprised on camera or in a title.
 
 ## Heat hooks
