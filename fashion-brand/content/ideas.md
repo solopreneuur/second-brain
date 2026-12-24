@@ -35,7 +35,7 @@ Notes:
 
 Notes:
 
-- The story only exists once it happens, so film the attempt as it goes: the note being written, the sample being packed, the flight.
+- The story only exists once it happens, so film the attempt as it goes: the note being written, the sample being packed, the flight. That includes the Atlanta idea: flying there to meet Sara Blakely in person (`people.md`).
 - It needs their yes before it is posted. People at that level say no fast to being surprised on camera or in a title.
 
 ## Heat hooks

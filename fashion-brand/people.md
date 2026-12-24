@@ -88,6 +88,10 @@ How to pitch her (my note, 24 Dec):
 - The mailed sample is the demonstration.
 - Have the note written before the prototype exists, so it goes out the week the sample is right.
 
+Idea, 24 Dec: she lives in Atlanta. Fly to Atlanta directly to find her.
+
+- Open point (Claude's flag, my call): the version of this that works is meeting her where she has chosen to be public, such as a talk, a signing or a brand event in Atlanta, with the sample in hand. Turning up unannounced at a home or office reads as pressure and can close the door for good. The intro through Eileen comes first; the trip is the follow-through.
+
 Priority: high. I will gun hard for her. She is the best fit for the marketing seat: she built a category on story and demonstration with almost no ad budget.
 
 Why it matters: Spanx is the closest parallel in the brand study. See `brand/positioning.md` and `brand-study/brands/spanx.md`. Samples only exist after the prototype, so this waits until then.
