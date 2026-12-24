@@ -38,8 +38,8 @@ Sara Blakely: "will gun hard for her".
 | Who | My note | Status |
 |---|---|---|
 | Tommy Hilfiger creative director | Talk to | Not contacted |
-| Jayden Kang | Knows a designer in LA who worked for Ye directly. Said he can connect me | Offered the intro, 24 Dec |
-| The LA designer who worked for Ye directly | Through Jayden Kang. "Start of seeds going into that world." He would know people. I am willing to fly to LA to meet him | Intro offered, not made yet |
+| Jayden Kang | Knows a designer in LA who worked for Ye directly. Said he can connect me | Gave me the designer's contact, 24 Dec |
+| The LA designer who worked for Ye directly (Day Lee) | Through Jayden Kang. "Start of seeds going into that world." He would know people. I am willing to fly to LA to meet him | Got the contact 24 Dec, I have the number. Not messaged yet: "will wait a bit I think since this is cold. Better when I have a bit more something." Will reach out the moment I get back from Chicago |
 | Cray Stevenson | Ricky's friend who runs a clothing brand. Get connected. I have the number | Not contacted |
 | High school friend's mom | CPO at C&A, the European clothing brand. Possible advisor | Contacted. In progress of getting connected |
 | Ez | Starting a fashion brand too. Talk to him | Texted 24 Dec |
