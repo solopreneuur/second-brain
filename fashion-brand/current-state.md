@@ -68,6 +68,7 @@ From `reports/`. Added 24 Dec 2026.
 - Market research: done as far as desk research can go. See `research/`.
 - Brand study of 21 brands: done. See `brand-study/`.
 - Two 2027 industry reports read and filed. See `reports/`.
+- My own notes sorted into the folder on 24 Dec: `thesis.md`, `people.md`, `parked.md`, `content/`, `in-person.md`, `product/design-brief.md`, `business/operations.md`, `brand/website.md`.
 - Next: learn garment and fabric basics, book the showroom and sample rooms, then prototype in January. See `plan.md`.
 
 ## Open questions
@@ -79,3 +80,7 @@ From `reports/`. Added 24 Dec 2026.
 5. Entity: New York LLC or Delaware C corp.
 6. Which headline pulls: looks like fall / not linen / fits a bigger frame / fixes overheating. (Traffic test.)
 7. How does the cut handle a customer whose size is changing? (GLP-1; ask the pattern maker.)
+8. The voice: does roast-style content that names the body belong on the brand's page, or only on mine? (`content/ideas.md`)
+9. Can the piece be worn as the shirt as well as a layer? (`product/design-brief.md`)
+10. Where it gets made after the sample: China, Japan or India. And whether Mandarin stays. (`parked.md`)
+11. Hot countries as a market. (`parked.md`)

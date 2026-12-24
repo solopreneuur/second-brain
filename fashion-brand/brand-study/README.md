@@ -46,6 +46,10 @@ Each file is complete: timeline, where the founder was at 25, zero to one (the f
 | 20 | Luxury and heritage | HERMÈS, Thierry Hermès and six generations | `brands/hermes.md` |
 | 21 | Personality-led | SKIMS, Kim Kardashian, Jens Grede, Emma Grede | `brands/skims.md` |
 
+## How far to trust it
+
+My own note when I asked for this: do more market research on the history of brands, but take it with a grain of salt because there is AI in it. That caveat stands. Each profile carries a sourcing score and marks what is unverified.
+
 ## Known stale lines
 
 - The study says "price: open". Price is now settled at premium, about $245. See `../current-state.md`.

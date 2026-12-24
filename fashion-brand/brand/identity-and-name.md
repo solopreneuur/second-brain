@@ -44,7 +44,7 @@ Probably Japanese. Not locked in. Decide after the two books and the showroom. J
 
 ## Naming
 
-Two names are needed: the **brand** and the **category** (the short phrase for "fall in summer").
+Brand name is on my to-do list (`../plan.md`). Two names are needed: the **brand** and the **category** (the short phrase for "fall in summer").
 
 Direction for the brand name: an Urdu word, written in English, that reads as a neutral brand name. People who know the language recognise it; everyone else sees a good name.
 
@@ -63,7 +63,28 @@ Direction for the brand name: an Urdu word, written in English, that reads as a 
 - Season: rut, mausam, khizan (autumn)
 - Cloth and making: dhaga (thread), tana-bana (warp and weft)
 
+### My own name ideas (24 Dec)
+
+| Name | My note | Against the criteria |
+|---|---|---|
+| Jaang | War | Easy to say. Hard and aggressive, which pulls against a warm, refined world |
+| Dawa | Medicine. Sounds ugly | The meaning fits the painkiller idea. I ruled it out on sound |
+| Daawa | Preach | For many Muslims the word means the call to the faith. That is a heavy meaning for a clothing label and a risk on the "clean elsewhere" test |
+| Umeed | Desire. Strong | The one I marked strong. Two syllables, easy to say. The usual English gloss is hope, so decide which meaning the story carries. It is a common word, so expect other uses |
+
+None of these has been checked for trademark, domain, handles or an existing fashion label.
+
 Notes: saba and rut pass the pronunciation test. Khizan has the best meaning and is harder to say. Saya may already be a clothing label in Pakistan (check first).
+
+## Sound: what does the music I like look like as clothing
+
+My note: use my taste in rap to guide the look.
+
+- One world: Saba, Smino, Brent, Frank Ocean, Kanye, J. Cole.
+- The other: Travis Scott, Uzi, Carti, Kanye.
+- "That's two different styles and brand themes."
+
+Resolved 24 Dec: the first. "The saba smino influence in terms of refined rb alternative look." Warm, textured, refined. The second world is darker and louder, and closer to the black tech look I was unsure about for the site.
 
 ## Visual direction
 

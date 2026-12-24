@@ -13,6 +13,14 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 | `current-state.md` | The brand as it stands today: mission, claims, customer, product, price, open questions |
 | `plan.md` | The to-do list in order, and the calendar counted back from summer |
 | `decisions.md` | Dated log of what was decided and what was dropped, in my words where possible |
+| `thesis.md` | Why this, why now, why me: my original reasoning, each belief with where it stands, the forks and how they resolved |
+| `people.md` | Everyone named in my notes, sorted by what they are for, with contact status |
+| `parked.md` | Ideas and questions not in the plan, with why each is parked and what would bring it back |
+| `in-person.md` | Events, pop-ups and stunts, and what each is for |
+| `content/ideas.md` | Every content idea, sorted by job: waitlist, the build story, heat hooks, the big guy problem, linen, proof |
+| `brand/website.md` | Landing page and site: the design scribble, references to collect, where it stands |
+| `product/design-brief.md` | The design questions the piece must answer: the scaffolding question, when it is worn, fit, techniques |
+| `business/operations.md` | First drop by pre-order, unit economics worksheet, selling in person, where it gets made, funding, business plan, the AI back end |
 | `brand/positioning.md` | The pitch, the selling points, premium vs luxury, brand vs label, the moat |
 | `brand/identity-and-name.md` | The four strands of me in the brand, South Asian design thinking, naming rules and candidates |
 | `brand/marketing.md` | Proof, the subway test, heat-wave timing, landing page direction, Spanx parallels |
@@ -28,7 +36,7 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 | `research/first-pass-report.md` | The short first report (23 Dec) |
 | `reports/` | Notes on outside industry reports: State of Fashion 2027, Pinterest Predicts 2027 |
 | `brand-study/` | The 21-brand study in full, as markdown: one complete file per brand, the cases, patterns, charts and my position |
-| `raw/` | Things I pasted in: the Gemini fabric conversation, Reddit tool outputs, the Reddit thread |
+| `raw/` | Things I pasted in, untouched: the Gemini fabric conversation, Reddit tool outputs, the Reddit thread, my own notes of 24 Dec, and a line-by-line record of where each note went |
 
 ## Related files elsewhere in this repo
 

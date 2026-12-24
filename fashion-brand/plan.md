@@ -58,6 +58,48 @@ The fabric hunt is the likeliest thing to slip. The first real heat wave of the 
 26. Pre-orders or deposits, then the first run. Reserve extra cloth so a restock is fast if a heat wave sells it out.
 27. Reviews and try-on content from the first 50 to 150 buyers, bigger guys included. Keep product information structured so AI shopping tools can find it.
 
+## Added from my notes (24 Dec), not yet scheduled
+
+Learning and research:
+
+- Study D2C unit economics. Marked important. Then fill in the worksheet in `business/operations.md` once the first quotes are in: cost to make and receive each garment, marketing, fulfilment, returns, overhead, and my price against similar products.
+- Study how newer brands use social media, and how much of their growth was organic against paid. My note names "glowie" as one to look at. The three in `brand-study/cases/new-era-brands.md` are a start.
+- Check Reddit for fashion communities, and add them to the reader when I build my personal agent. The reader is part of that agent: Substacks and other reading that I print out to stay on the cutting edge, curated by the agent.
+- Look at other fashion brands' websites for design philosophy ideas (`brand/website.md`).
+- Study basic anatomy and why the fall look works better on different body types (`product/design-brief.md`).
+- An afternoon on how big animals stay cool in hot climates (`parked.md`).
+
+People:
+
+- Work through `people.md`. Tina Ma and the girl from the walk first.
+- Sara Blakely route: mail samples once the prototype exists.
+
+Making and brand assets:
+
+- Shoot b-roll of the Garment District and the prototype from the first visit.
+- Packaging and logo.
+- Brand guide for Annie.
+- Photographer and models (Nat knows male models).
+- Start keeping production data from the first sample: pattern, each operation, time per step.
+
+Content:
+
+- Winter waitlist content, starting from the hooks in `content/ideas.md`.
+- Decide where the line sits between my page and the brand's page.
+
+Summer:
+
+- Pop-ups and selling in person for fast market data (`in-person.md`).
+- The platform test with strangers.
+- Big-guy events.
+
+Later:
+
+- Write the business plan, after the first fabric and sample quotes (`business/operations.md`).
+- Shopify MCP when I build the business agent.
+
+Already done from the notes: market research on fall against summer sentiment (`research/`), the brand stories (`brand-study/`), the first look into materials (`product/materials-and-construction.md`).
+
 ## Personal (side track, evenings)
 
 - Cancel Vercel and any other lingering memberships.

@@ -44,6 +44,9 @@ Newest at the bottom. Quotes are my own words from the session.
 
 - No PDFs in this folder: "nothing in there should be a pdf at all". The brand study is kept in full as markdown, and reports are kept as notes only.
 
+- My scattered notes were sorted into the folder by meaning, every line. New categories: thesis, people, parked, content, in person. `raw/2026-12-24-where-each-line-went.md` shows where each line landed.
+- Notes added the same day: unit economics is important and "will need to do this"; pop-ups and selling in person are "a way to get FAST market data, summer activity"; "should probably write the business plan at some point"; Shopify MCP for the business agent.
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.
