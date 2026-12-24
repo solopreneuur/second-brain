@@ -16,6 +16,7 @@ My words, 24 Dec: "These are actually INSANE excellent advisors and fill the gap
 | Who | The gap they fill | Status |
 |---|---|---|
 | Tommy Hilfiger creative director | The design side. "Would be amazing for design side" | Not contacted yet |
+| Other design-side leads | Day Lee, the LA designer who worked for Ye (through Jayden Kang), and the creative director at Supreme (through Zaid) | See the rows below for status |
 | High school friend's mom, CPO at C&A | The business side: SKUs and an inventory-heavy business. "Absolutely advisor yes" | Connection in progress |
 
 | A marketing advisor (nobody named yet) | "A 3rd would be a marketing advisor that would be an insane team" | Open seat. People already in my notes who touch this: Oliver (ads), Cray Stevenson (runs a clothing brand), the Sara Blakely route |
@@ -39,6 +40,8 @@ Sara Blakely: "will gun hard for her".
 |---|---|---|
 | Tommy Hilfiger creative director | Talk to | Not contacted |
 | Jayden Kang | Knows a designer in LA who worked for Ye directly. Said he can connect me | Gave me the designer's contact, 24 Dec |
+| Zaid | Close friend. His family friend's brother is creative director at Supreme. Said he will make the contact | Offered 24 Dec. Has not reached out yet |
+| Creative director at Supreme | Through Zaid: his family friend's brother | Intro offered, not made yet |
 | The LA designer who worked for Ye directly (Day Lee) | Through Jayden Kang. "Start of seeds going into that world." He would know people. I am willing to fly to LA to meet him | Got the contact 24 Dec, I have the number. Not messaged yet: "will wait a bit I think since this is cold. Better when I have a bit more something." Will reach out the moment I get back from Chicago. Jayden has not texted him, so he is not expecting me |
 | Cray Stevenson | Ricky's friend who runs a clothing brand. Get connected. I have the number | Not contacted |
 | High school friend's mom | CPO at C&A, the European clothing brand. Possible advisor | Contacted. In progress of getting connected |
