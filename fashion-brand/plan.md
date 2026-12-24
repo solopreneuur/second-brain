@@ -71,7 +71,7 @@ Learning and research:
 
 People:
 
-- Work through `people.md`. Tina Ma and the girl from the walk first.
+- Work through `people.md`. Texted on 24 Dec: Tina Ma, Ez, Annie, Naomi, Eric (conversation started), Tamer. The C&A connection through my friend's mom is in progress. Still to reach: the girl from the walk and the rest.
 - Sara Blakely route: mail samples once the prototype exists.
 
 Making and brand assets:

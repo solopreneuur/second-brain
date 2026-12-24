@@ -86,7 +86,7 @@ India also ties to the heritage strand, and to craft houses like Chanakya in `..
 ## Funding
 
 - The question: do I need funding?
-- Starting points: Tamer as a starting investor, and my high school friend's mom as an advisor.
+- Starting points: Tamer as a starting investor, and my high school friend's mom as an advisor. She is CPO at C&A, and that connection is in progress (`../people.md`).
 - If I ask Tamer for a small investment, have a clear reason and say what I would spend it on. Not vibes.
 
 What the folder says so far: pre-orders fund the first run, and the first prototype is about $1,000 to $2,500 (estimate). Ten of the 21 brands in the study were self-funded for seven years or more.

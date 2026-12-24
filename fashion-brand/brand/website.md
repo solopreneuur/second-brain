@@ -9,6 +9,8 @@ Timing: first version in January (see `../plan.md`). The page's job as a test is
 - Look at other fashion brands' websites to get design philosophy ideas.
 - Text the guy who lived in Vietnam. His site had an incredible design and I want to know how he did it. (`../people.md`)
 
+- Annie: texted 24 Dec about website and design. Waiting. (`../people.md`)
+
 ## Where it stands
 
 - I first pictured this in black, Starlink style, and worried it could feel too tech. The product sells against the sportswear look of tech blazers, and fall's own language is warm: texture, wool tones, natural light.

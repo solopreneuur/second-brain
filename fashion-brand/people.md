@@ -2,6 +2,8 @@
 
 Everyone named in my notes for this brand, sorted by what they are for. Status is "not contacted" unless a line says otherwise. Update it when I reach out.
 
+Statuses last updated: 24 Dec 2026.
+
 Two principles from my notes:
 
 - Think about who I can work with.
@@ -11,7 +13,7 @@ Two principles from my notes:
 
 | Who | My note | Status |
 |---|---|---|
-| Tina Ma | The starting point. Text her | Not contacted. "if they respond lol" |
+| Tina Ma | The starting point. Text her | Texted 24 Dec. Waiting on a reply |
 | The girl I met on the walk | The other starting point. Text her | Not contacted |
 
 ## In fashion or close to it
@@ -20,38 +22,38 @@ Two principles from my notes:
 |---|---|---|
 | Tommy Hilfiger creative director | Talk to | Not contacted |
 | Cray Stevenson | Ricky's friend who runs a clothing brand. Get connected. I have the number | Not contacted |
-| High school friend's mom | My note says "CNA euro HM brand line". I read that as a European or H&M brand line; confirm what it means. Possible advisor | Not contacted |
-| Ez | Starting a fashion brand too. Talk to him | Not contacted |
+| High school friend's mom | CPO at C&A, the European clothing brand. Possible advisor | Contacted. In progress of getting connected |
+| Ez | Starting a fashion brand too. Talk to him | Texted 24 Dec |
 | Woman who went to the Beijing fashion institute | I met her. She might be useful | Not contacted |
 | Chicago fashion coalition guy | Reach out? | Undecided |
 | Daniel Dong | Look into him | Not looked into |
 
 ## To talk to (no reason written)
 
-| Who | My note |
-|---|---|
-| Khaled | Talk to |
-| Eric | Talk to. Also: join Eric's program and start learning Mandarin (see `parked.md`) |
-| Annabe | Talk to |
-| Naomi | Text Naomi? |
-| Sreya | Text later |
+| Who | My note | Status |
+|---|---|---|
+| Khaled | Talk to | Not contacted |
+| Eric | Talk to. Also: join Eric's program and start learning Mandarin (see `parked.md`) | Texted 24 Dec. Conversation started |
+| Annabe | Talk to | Not contacted |
+| Naomi | Text Naomi? | Texted 24 Dec |
+| Sreya | Text later | Not contacted |
 
 ## Ask for connections
 
-| Who | My note |
-|---|---|
-| Quincy | Ask if she has any connects in fashion |
-| Tamer | Ask if he has any connects in fashion |
+| Who | My note | Status |
+|---|---|---|
+| Quincy | Ask if she has any connects in fashion | Not contacted |
+| Tamer | Ask if he has any connects in fashion | Texted 24 Dec |
 
 ## Help with making and marketing
 
-| Who | What for |
-|---|---|
-| Oliver | Talk to him when ad work becomes relevant |
-| Annie | Needs a brand guide from me |
-| Nat | Knows male models. I will need a clothing photographer and models |
-| Juzu | Talk about the challenges of orders and shipping, if any |
-| The guy who lived in Vietnam | His website design was incredible. Text him and ask how he did it |
+| Who | What for | Status |
+|---|---|---|
+| Oliver | Talk to him when ad work becomes relevant | Not yet relevant |
+| Annie | Website and design. She will need a brand guide from me | Texted 24 Dec about website and design. Waiting |
+| Nat | Knows male models. I will need a clothing photographer and models | Not contacted |
+| Juzu | Talk about the challenges of orders and shipping, if any | Not contacted |
+| The guy who lived in Vietnam | His website design was incredible. Text him and ask how he did it | Not contacted |
 
 ## The Sara Blakely route
 
@@ -66,8 +68,8 @@ Why it matters: Spanx is the closest parallel in the brand study. See `brand/pos
 
 | Who | My note |
 |---|---|
-| Tamer | Possible starting investor. If I ask for a small investment, have a clear reason and say what I would spend it on. Not vibes |
-| High school friend's mom | Possible advisor |
+| Tamer | Possible starting investor. If I ask for a small investment, have a clear reason and say what I would spend it on. Not vibes. Texted 24 Dec (about fashion connections) |
+| High school friend's mom | CPO at C&A. Possible advisor. Connection in progress |
 
 The open question behind this: do I need funding at all? See `business/operations.md`.
 
