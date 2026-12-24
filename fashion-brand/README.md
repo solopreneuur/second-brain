@@ -1,0 +1,41 @@
+# Fashion brand
+
+Everything about the menswear brand: fall structure in summer, without overheating.
+
+Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so nothing depends on chat history or Claude's memory.
+
+**Start with `current-state.md`.** It is the one-page truth. Everything else is the evidence and the working behind it.
+
+## Map
+
+| Path | What it holds |
+|---|---|
+| `current-state.md` | The brand as it stands today: mission, claims, customer, product, price, open questions |
+| `plan.md` | The to-do list in order, and the calendar counted back from summer |
+| `decisions.md` | Dated log of what was decided and what was dropped, in my words where possible |
+| `brand/positioning.md` | The pitch, the selling points, premium vs luxury, brand vs label, the moat |
+| `brand/identity-and-name.md` | The four strands of me in the brand, South Asian design thinking, naming rules and candidates |
+| `brand/marketing.md` | Proof, the subway test, heat-wave timing, landing page direction, Spanx parallels |
+| `product/materials-and-construction.md` | The four jobs the cloth must do, fabric candidates, how jackets are built, glossary |
+| `product/cost-and-price.md` | Price anchor, cost ceiling, fabric budget, what summer tweed costs and why |
+| `product/making-the-sample.md` | Steps to a trial piece, what a pattern maker needs, who to contact, what to ask |
+| `business/setup.md` | Entity, trademark and protection, store and tech stack, fulfilment, partners |
+| `research/README.md` | Index of the market research and how far to trust each part |
+| `research/findings.md` | Conclusions: the three assumptions, demand signals, competitors, science, the case against |
+| `research/deep-report.md` | Condensed copy of the Research-mode deep report, with numbers and source links |
+| `research/reddit.md` | The Reddit thread I pasted, counted by hand, plus the tool outputs and prompts |
+| `research/notes/` | Raw research notes by thread (11 files) |
+| `research/first-pass-report.md` | The short first report (23 Dec) |
+| `brand-study/` | The 21-brand study: profiles, zero-to-one sections, cases, patterns, and the compact PDF |
+| `raw/` | Things I pasted in: the Gemini fabric conversation, Reddit tool outputs, the Reddit thread |
+
+## Related files elsewhere in this repo
+
+- `reflections/entries/2026-12-20-pasted-jacket-idea-notes.md` and `2026-12-22-pasted-brand-idea-notes-v2.md`: the original idea notes.
+- `reflections/entries/` 12-21 and 12-22 entries: the friction about committing, the overcoat lean, studying the greats.
+
+## Conventions
+
+- One topic per file. Update `current-state.md` whenever a decision changes, and add a line to `decisions.md`.
+- Numbers carry their source or the word "estimate". Anything from the Reddit research tool is marked unverified unless I checked the thread myself.
+- Plain language, no em dashes.
