@@ -18,7 +18,9 @@ My words, 24 Dec: "These are actually INSANE excellent advisors and fill the gap
 | Tommy Hilfiger creative director | The design side. "Would be amazing for design side" | Not contacted yet |
 | High school friend's mom, CPO at C&A | The business side: SKUs and an inventory-heavy business. "Absolutely advisor yes" | Connection in progress |
 
-Neither is an advisor yet. Both are leads.
+| A marketing advisor (nobody named yet) | "A 3rd would be a marketing advisor that would be an insane team" | Open seat. People already in my notes who touch this: Oliver (ads), Cray Stevenson (runs a clothing brand), the Sara Blakely route |
+
+None of them is an advisor yet. All are leads.
 
 ## Starting point
 
