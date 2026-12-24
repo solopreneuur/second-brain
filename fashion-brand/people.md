@@ -9,6 +9,17 @@ Two principles from my notes:
 - Think about who I can work with.
 - Getting into the industry means knowing the same people the industry knows.
 
+## Advisors I want
+
+My words, 24 Dec: "These are actually INSANE excellent advisors and fill the gaps i have too."
+
+| Who | The gap they fill | Status |
+|---|---|---|
+| Tommy Hilfiger creative director | The design side. "Would be amazing for design side" | Not contacted yet |
+| High school friend's mom, CPO at C&A | The business side: SKUs and an inventory-heavy business. "Absolutely advisor yes" | Connection in progress |
+
+Neither is an advisor yet. Both are leads.
+
 ## Starting point
 
 | Who | My note | Status |
