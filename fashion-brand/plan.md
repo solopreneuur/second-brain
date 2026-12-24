@@ -4,13 +4,18 @@ Last updated: 24 Dec 2026. I have about seven free days, then it is a sprint to 
 
 ## Right now (my call, 24 Dec)
 
-"Theres a shit ton of stuff going on." Highest return for me before I fly to Chicago:
+"Theres a shit ton of stuff going on." What matters before I fly to Chicago:
 
-1. Pick out and email the pattern makers. Shortlist and contacts are in `product/making-the-sample.md`.
-2. Pick the fabric shops. "This is the easiest." Stylem needs a reservation.
-3. Finish the two books.
+**Today through Sunday 27 Dec**
 
-Order: send the emails first, because replies are slow over the holidays. Then read.
+1. The books. Just focus on reading.
+2. Keep reaching out to connects, looking for potential partners (`people.md`).
+3. Actively think about the brand name and the line for the new category (`brand/identity-and-name.md`).
+
+**Monday 28 Dec, morning**
+
+4. Email the pattern makers. Not on Christmas: "i wouldnt want it buried, its best to email monday morning". Shortlist and contacts are in `product/making-the-sample.md`. Reminder is on my calendar for 9am.
+5. Call Stylem to reserve the showroom for the first week of January, and pick the other fabric shops. "This is the easiest."
 
 ## Calendar, counted back from when men shop
 

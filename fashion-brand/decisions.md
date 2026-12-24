@@ -49,6 +49,8 @@ Newest at the bottom. Quotes are my own words from the session.
 
 - Advisors I am going after: the Tommy Hilfiger creative director for design, my friend's mom (CPO at C&A) for the product and inventory side, and a marketing advisor, with Sara Blakely as the one to "gun hard for". "These arent team they are advisors." New lead the same day: Jayden Kang can connect me to an LA designer who worked for Ye directly; "im even willing to fly to la to meet this guy".
 
+- This week: today through Sunday is the books, reaching out to connects for potential partners, and thinking about the name and the category line. Emails to pattern makers go out Monday morning 28 Dec, not on Christmas: "i wouldnt want it buried".
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

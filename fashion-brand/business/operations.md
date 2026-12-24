@@ -58,19 +58,21 @@ Why it fits: online tells me who clicked. In person tells me who touched it, tri
 
 My note: I should probably write the business plan at some point. Reference: https://www.shopify.com/blog/clothing-line-business-plan
 
-Most of a plan already exists in this folder, so writing it is mostly assembly:
+The guide lays out nine sections. Most of them already exist in this folder, so writing the plan is mostly assembly (guide read 24 Dec 2026):
 
-| Plan section | Where it already lives |
-|---|---|
-| Summary, mission, the idea | `../current-state.md`, `../thesis.md` |
-| Market and competitors | `../research/findings.md`, `../reports/` |
-| Customer | `../current-state.md`, `../brand/positioning.md` |
-| Product | `../product/` |
-| Brand and marketing | `../brand/`, `../content/`, `../in-person.md` |
-| Operations and production | this file, `setup.md` |
-| Team and advisors | `../people.md` |
-| Financials | The unit economics worksheet above. This is the section that does not exist yet |
-| Funding ask, if any | The funding section below |
+| Section in the guide | Where it already lives | State |
+|---|---|---|
+| 1. Executive summary | `../current-state.md` | Written last. Material is there |
+| 2. Mission statement: purpose, value proposition, values, legal structure | `../current-state.md`, `../thesis.md`, `setup.md` | Mission done. Entity undecided |
+| 3. Market analysis: size, trends, customers, competitors | `../research/findings.md`, `../reports/` | Done |
+| 4. Core products: categories, prototyping, pricing | `../product/` | Price set. Prototype in January |
+| 5. Organizational structure: founders, roles | `../people.md` | Just me, plus advisor leads |
+| 6. Operations plan: manufacturing, fulfilment, inventory, channels, compliance | this file, `setup.md`, `../in-person.md` | Mostly there. Compliance not looked at |
+| 7. Marketing plan: channels, spend, in-house or outsourced | `../brand/marketing.md`, `../content/ideas.md` | Channels there. No spend numbers |
+| 8. Financial plan: projections, startup costs, funding | The unit economics worksheet above | The real gap |
+| 9. Growth strategy: dated milestones | `../plan.md` | Calendar to summer exists. Nothing past the first run |
+
+What the guide asks for in the financial plan: at least 12 months of revenue, cost of goods, gross margin, operating costs and net profit, plus a stress test such as a 30% drop in conversion or a 20% rise in cost of goods. It also notes samples cost more per unit than production, so do not price from sample costs.
 
 When: after the first fabric and sample quotes, because the financial section is empty without them.
 
