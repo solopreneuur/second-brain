@@ -76,6 +76,7 @@ What it means:
 - Engineered cool: Twillory AIR, Uniqlo AirSense, Ministry of Supply, Mizzen+Main. Blazers that read as sportswear.
 - The same idea at luxury prices: Drake's and Articles of Style "summer tweed".
 - Seersucker: Billy Reid Woodsman Jacket (from the Reddit thread).
+- Levi's Linen+ Denim (checked 24 Dec 2026 on levi.com): launched Spring 2025, linen blended into denim. The line includes a Trucker Jacket and a Relaxed Fit Trucker, plus jeans. Levi's sells it as denim you can wear in any season and says the cloth keeps its structure while staying breathable. This is the closest mainstream comp: a fall-coded jacket in a cooler cloth. It is a fabric option inside Levi's normal fits, sold on comfort, not a brand or category built on the idea. Current stock in December not confirmed; price not checked.
 - Big and tall: DXL, in decline, not leading with heat.
 - Crowdfunded: Gottlich AIR passed $150k on Kickstarter; Woodies Unbound $54k.
 
