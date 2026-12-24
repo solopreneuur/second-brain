@@ -76,6 +76,7 @@ And this is not stopping content. It is an extension of it: social media marketi
 Where it stands:
 
 - These grew into the four strands in `brand/identity-and-name.md`: big guy, South Asian heritage, the Saba and Smino look, engineer.
+- On number 4 and content generally, my own read on 24 Dec: "a strong start with this but still v much a novice".
 - Number 3 is uncertain. One of my own notes on 24 Dec says the Mandarin thread is "probably retired". See `parked.md`.
 
 ## The question to keep asking

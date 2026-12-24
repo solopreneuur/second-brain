@@ -20,7 +20,11 @@ My words, 24 Dec: "These are actually INSANE excellent advisors and fill the gap
 
 | A marketing advisor (nobody named yet) | "A 3rd would be a marketing advisor that would be an insane team" | Open seat. People already in my notes who touch this: Oliver (ads), Cray Stevenson (runs a clothing brand), the Sara Blakely route |
 
-None of them is an advisor yet. All are leads.
+None of them is an advisor yet. All are leads. My framing: "these arent team they are advisors". Most people at this level do it for free. Anything formal comes later. For now it is seeds planted.
+
+On the marketing seat, my own read of where I am: "a strong start with this but still v much a novice". So the marketing advisor is a real gap, not a nice-to-have.
+
+Sara Blakely: "will gun hard for her".
 
 ## Starting point
 
@@ -74,6 +78,8 @@ None of them is an advisor yet. All are leads.
 - She clearly cares about new-generation entrepreneurs.
 - So mailing samples is a start.
 - Keep replying to Eileen's stories now and then. She may be able to connect me directly.
+
+Priority: high. I will gun hard for her. She is the best fit for the marketing seat: she built a category on story and demonstration with almost no ad budget.
 
 Why it matters: Spanx is the closest parallel in the brand study. See `brand/positioning.md` and `brand-study/brands/spanx.md`. Samples only exist after the prototype, so this waits until then.
 
