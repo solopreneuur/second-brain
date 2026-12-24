@@ -1,6 +1,6 @@
 # Pinterest Predicts 2027
 
-File: `pinterest-predicts-2027.pdf`, 26 pages. Notes written 24 Dec 2026, in my own words.
+Source: Pinterest Predicts 2027, 26 pages. The PDF is not kept in this repo. Notes written 24 Dec 2026, in my own words.
 
 What it is: Pinterest's yearly list of trends it expects to break out, built from its own global search data. Growth figures compare September 2025 to August 2026 with the year before.
 

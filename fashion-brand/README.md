@@ -26,8 +26,8 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 | `research/reddit.md` | The Reddit thread I pasted, counted by hand, plus the tool outputs and prompts |
 | `research/notes/` | Raw research notes by thread (11 files) |
 | `research/first-pass-report.md` | The short first report (23 Dec) |
-| `reports/` | Outside industry reports kept whole, each with a notes file: State of Fashion 2027, Pinterest Predicts 2027 |
-| `brand-study/` | The 21-brand study: profiles, zero-to-one sections, cases, patterns, and the compact PDF |
+| `reports/` | Notes on outside industry reports: State of Fashion 2027, Pinterest Predicts 2027 |
+| `brand-study/` | The 21-brand study in full, as markdown: one complete file per brand, the cases, patterns, charts and my position |
 | `raw/` | Things I pasted in: the Gemini fabric conversation, Reddit tool outputs, the Reddit thread |
 
 ## Related files elsewhere in this repo
@@ -40,3 +40,4 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 - One topic per file. Update `current-state.md` whenever a decision changes, and add a line to `decisions.md`.
 - Numbers carry their source or the word "estimate". Anything from the Reddit research tool is marked unverified unless I checked the thread myself.
 - Plain language, no em dashes.
+- Markdown and plain text only. No PDFs or other binary files anywhere in this folder.

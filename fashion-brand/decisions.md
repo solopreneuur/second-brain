@@ -42,6 +42,8 @@ Newest at the bottom. Quotes are my own words from the session.
 - Added two outside reports to `reports/`: The State of Fashion 2027 and Pinterest Predicts 2027. They change nothing in the thesis. They add urgency (big brands are moving on breathable everyday clothes) and one complication (GLP-1 users want fitted, not covered-up).
 - A Claude skill, `fashion-brand`, was drafted to load this folder at the start of a chat and save updates back to it.
 
+- No PDFs in this folder: "nothing in there should be a pdf at all". The brand study is kept in full as markdown, and reports are kept as notes only.
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

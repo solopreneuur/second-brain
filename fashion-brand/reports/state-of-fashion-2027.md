@@ -1,6 +1,6 @@
 # The State of Fashion 2027 (BoF and McKinsey)
 
-File: `state-of-fashion-2027.pdf`, 141 pages, published Nov 2026. Notes written 24 Dec 2026, in my own words, for what bears on the brand. Page numbers point back to the PDF.
+Source: The State of Fashion 2027, BoF and McKinsey, 141 pages, published Nov 2026. The PDF is not kept in this repo. Notes written 24 Dec 2026, in my own words, for what bears on the brand. Page numbers point back to the PDF.
 
 How it was read: executive summary, Off Season, Scale Without Scale and The Reshaped Consumer in full. Industry outlook, All Eyes on America, Gen Z, The Human Touch, China's Rising Stars and The Valuation Divide skimmed. Wealth Without Borders, The Portfolio Question and the Global Fashion Index were not read closely.
 
