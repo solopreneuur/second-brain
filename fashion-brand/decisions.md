@@ -39,6 +39,9 @@ Newest at the bottom. Quotes are my own words from the session.
 - Materials probably stay Japanese. Philosophy and possibly the name carry the identity: "an urdu word, written in english and not distrinctly urdu, but the hints of identity sewn through the brand".
 - Two people move faster than one. Extra hands can be paid by the hour; a real partner would come from the garment side.
 
+- Added two outside reports to `reports/`: The State of Fashion 2027 and Pinterest Predicts 2027. They change nothing in the thesis. They add urgency (big brands are moving on breathable everyday clothes) and one complication (GLP-1 users want fitted, not covered-up).
+- A Claude skill, `fashion-brand`, was drafted to load this folder at the start of a chat and save updates back to it.
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

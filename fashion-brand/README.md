@@ -26,6 +26,7 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 | `research/reddit.md` | The Reddit thread I pasted, counted by hand, plus the tool outputs and prompts |
 | `research/notes/` | Raw research notes by thread (11 files) |
 | `research/first-pass-report.md` | The short first report (23 Dec) |
+| `reports/` | Outside industry reports kept whole, each with a notes file: State of Fashion 2027, Pinterest Predicts 2027 |
 | `brand-study/` | The 21-brand study: profiles, zero-to-one sections, cases, patterns, and the compact PDF |
 | `raw/` | Things I pasted in: the Gemini fabric conversation, Reddit tool outputs, the Reddit thread |
 

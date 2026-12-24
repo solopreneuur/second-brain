@@ -53,10 +53,21 @@ Not covered by any of the six, and the only open question that matters: **will m
 - Engineer: gives an AI-native operation behind the scenes. Never on the label.
 - Long-term: build a generational brand as a South Asian founder. It is not a South Asian brand.
 
+## Outside signals (2027 reports)
+
+From `reports/`. Added 24 Dec 2026.
+
+- Heat and weather are a headline theme of The State of Fashion 2027. 55% of shoppers in the US, UK and China say they buy more lightweight or breathable clothing than two to three years ago (US 51%).
+- Big brands are being told to make breathable versions of everyday clothes. Levi's Linen+ Denim and Muji Air-Permeable already exist. The window is open and getting shorter.
+- GLP-1 users (19 million in the US, heading to 39 million by 2030) are re-buying wardrobes, switching brands and trading up. They move toward fitted and bolder, not covered-up. Keep the pitch on looking better, not hiding.
+- New brands get tried because of reviews and recommendations. The tools are not an edge.
+- Pinterest Predicts 2027: a rugged, layered, heritage look is trending, and so is plaid including madras. Styling inputs only.
+
 ## Where things are
 
 - Market research: done as far as desk research can go. See `research/`.
 - Brand study of 21 brands: done. See `brand-study/`.
+- Two 2027 industry reports read and filed. See `reports/`.
 - Next: learn garment and fabric basics, book the showroom and sample rooms, then prototype in January. See `plan.md`.
 
 ## Open questions
@@ -67,3 +78,4 @@ Not covered by any of the six, and the only open question that matters: **will m
 4. Brand name and category name.
 5. Entity: New York LLC or Delaware C corp.
 6. Which headline pulls: looks like fall / not linen / fits a bigger frame / fixes overheating. (Traffic test.)
+7. How does the cut handle a customer whose size is changing? (GLP-1; ask the pattern maker.)

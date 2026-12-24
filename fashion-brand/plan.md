@@ -33,7 +33,7 @@ The fabric hunt is the likeliest thing to slip. The first real heat wave of the 
 ### Actions (by 4 Jan)
 
 9. Buy a thrifted blazer and a seam ripper, and take the jacket apart.
-10. Visit the comps (Buck Mason, Todd Snyder, Billy Reid) and try them on. Note weight, cling, where sizes stop.
+10. Visit the comps (Buck Mason, Todd Snyder, Billy Reid) and try them on. Note weight, cling, where sizes stop. Also handle Levi's Linen+ Denim and Muji Air-Permeable (from the State of Fashion report).
 11. Choose my reference garment.
 12. Sketch the front and back, showing what I would change on the reference piece.
 13. Write down my measurements and the fit I want.
@@ -55,7 +55,8 @@ The fabric hunt is the likeliest thing to slip. The first real heat wave of the 
 23. Waitlist live with traffic by March. Four headlines tested: looks like fall / the summer layer that is not linen / fits a bigger frame / fixes overheating.
 24. Launch videos. The subway platform test with a thermometer in shot.
 25. Comparative cooling test at a lab once the sample is right (roughly $600 to $900 per outfit at a university lab, to be quoted).
-26. Pre-orders or deposits, then the first run.
+26. Pre-orders or deposits, then the first run. Reserve extra cloth so a restock is fast if a heat wave sells it out.
+27. Reviews and try-on content from the first 50 to 150 buyers, bigger guys included. Keep product information structured so AI shopping tools can find it.
 
 ## Personal (side track, evenings)
 
