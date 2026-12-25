@@ -72,6 +72,8 @@ My two examples:
 
 So the filter is now: founders who built a proper D2C consumer brand from zero, in clothing or not, where the product is new-ish and the customer's behavior stays the same.
 
+Where my own product sits on that line (25 Dec): "Its out there but not THAT out there that would have been the coat." The chore coat or overshirt is a familiar thing to put on. The overcoat was the version that asked for new behavior, which is why it was dropped.
+
 First person to talk to under this filter: my friend with the skincare company. Already reachable.
 
 Where a non-clothing founder can and cannot help (Claude's read, mine to confirm):
