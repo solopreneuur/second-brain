@@ -56,6 +56,7 @@ Sara Blakely: "will gun hard for her".
 | Who | My note | Status |
 |---|---|---|
 | My friend with a skincare company | A D2C brand whose zero-to-one activities look the same as mine. Worth a one-on-one (`founders.md`) | Not asked yet |
+| Freddy's friend in Chicago | Had a fashion brand but no money to do anything with it. Reached through Freddy | Added 25 Dec. Not contacted |
 | My friend doing an IBS supplement with breast milk | A founder too, but his path is "way diff": a new kind of product | For contrast, not a model |
 
 ## To talk to (no reason written)
