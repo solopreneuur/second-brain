@@ -40,7 +40,7 @@ Sara Blakely: "will gun hard for her".
 |---|---|---|
 | Tommy Hilfiger creative director | Talk to | Not contacted |
 | Jayden Kang | Knows a designer in LA who worked for Ye directly. Said he can connect me | Gave me the designer's contact, 24 Dec |
-| Jeffery | Model based in NYC. Walked New York Fashion Week. Not sure yet how far his connections go | Talking now, 24 Dec |
+| Jeffrey | A connect. Fashion model based in NYC who just got signed. Walked New York Fashion Week. Not sure yet how far his connections go | Talking since 24 Dec |
 | Zaid | Close friend. His family friend's brother is creative director at Supreme. Said he will make the contact | Offered 24 Dec. Has not reached out yet |
 | Creative director at Supreme | Through Zaid: his family friend's brother | Intro offered, not made yet |
 | The LA designer who worked for Ye directly (Day Lee) | Through Jayden Kang. "Start of seeds going into that world." He would know people. I am willing to fly to LA to meet him | Got the contact 24 Dec, I have the number. Not messaged yet: "will wait a bit I think since this is cold. Better when I have a bit more something." Will reach out the moment I get back from Chicago. Jayden has not texted him, so he is not expecting me |
@@ -83,7 +83,7 @@ Sara Blakely: "will gun hard for her".
 | Oliver | Talk to him when ad work becomes relevant | Not yet relevant |
 | Annie | Website and design. She will need a brand guide from me | Texted 24 Dec about website and design. Waiting |
 | Nat | Knows male models. I will need a clothing photographer and models | Not contacted |
-| Jeffery | A working model in NYC, so also a lead for the shoot: models, and the photographers and stylists he has worked with | Talking now, 24 Dec |
+| Jeffrey | A signed model in NYC, so also a lead for the shoot: models, and the photographers and stylists he has worked with | Talking since 24 Dec |
 | Juzu | Talk about the challenges of orders and shipping, if any | Not contacted |
 | The guy who lived in Vietnam | His website design was incredible. Text him and ask how he did it | Not contacted |
 
