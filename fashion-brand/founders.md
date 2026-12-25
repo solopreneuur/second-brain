@@ -63,8 +63,9 @@ Already studied in depth in `brand-study/`: Sara Blakely (Spanx), Andy Dunn (Bon
 
 ## Still to find
 
-- Founders of big-guy or extended-size menswear who made it work.
-- South Asian founders of global menswear or lifestyle brands.
+The filter is one thing only: founders who built a proper brand from zero. Not founders picked for being big-guy brands or for being South Asian. I said those are not necessary people to meet (25 Dec).
+
+
 - Anyone who launched a jacket-first brand in the last three years.
 - Revenue or unit numbers for Corridor, Wythe, Outlier and Alex Crane.
 
