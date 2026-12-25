@@ -14,6 +14,7 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 | `plan.md` | The to-do list in order, and the calendar counted back from summer |
 | `decisions.md` | Dated log of what was decided and what was dropped, in my words where possible |
 | `thesis.md` | Why this, why now, why me: my original reasoning, each belief with where it stands, the forks and how they resolved |
+| `founders.md` | Founders who went zero to one on a path like mine, what each did, and how to learn from them |
 | `people.md` | Everyone named in my notes, sorted by what they are for, with contact status |
 | `parked.md` | Ideas and questions not in the plan, with why each is parked and what would bring it back |
 | `in-person.md` | Events, pop-ups and stunts, and what each is for |

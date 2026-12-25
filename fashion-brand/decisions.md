@@ -51,6 +51,8 @@ Newest at the bottom. Quotes are my own words from the session.
 
 - This week: today through Sunday is the books, reaching out to connects for potential partners, and thinking about the name and the category line. Emails to pattern makers go out Monday morning 28 Dec, not on Christmas: "i wouldnt want it buried".
 
+- New important task: "start looking for people who did this and went 0 to 1 actually successfuly". First list is in `founders.md`.
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

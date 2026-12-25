@@ -1,0 +1,62 @@
+# Founders who went zero to one
+
+My task, 24 Dec 2026: "start looking for people who did this and went 0 to 1 actually successfuly". Marked important.
+
+First pass, found by search on 24 Dec 2026. These are people closer to my exact situation than the 21 in `brand-study/`: outsiders, one product first, self-funded, many of them in New York. None is contacted and none is a connection yet. For people I already have a route to, see `people.md`.
+
+How "successful" is judged here: still running years later, with stores or stockists, and funded by the business. Revenue is only stated where a source gives it. Most are private and do not publish numbers.
+
+## Closest to my path, and in New York
+
+| Who | Brand | Why they are the closest | What the sources say |
+|---|---|---|---|
+| Dan Snyder | Corridor, NYC, 2013 | An outsider who taught himself and learned by knocking on doors in the Garment District. My exact route | Worked for the FBI. Learned to sew at night school. Had no mentor. Started in a sixth-floor East Village walk-up, sewing in the Garment District. Shirts over $200. Later listed as two stores and over 120 retail partners. Develops his own fabrics. Also runs a summer line dyed and made in a workshop in New Delhi |
+| Abe Burmeister and Tyler Clemens | Outlier, Brooklyn (Williamsburg), 2008 | Performance cloth in clothes that look normal. Fabric first. The closest to my product idea | Neither had clothing experience. Started with $15,000 between them. Went deep into the fabric supply chain and used materials big companies avoided on price. Online only, no seasons. Still funded by the two founders as of the last source |
+| Chris Riccobono (with Aaron Sanandres) | UNTUCKit, Hoboken and NYC, 2011 | Named a category from one simple insight that nobody believed in | Knew nothing about fashion. Investors disliked the idea and the name. Started with $150,000 from friends and family. Walked the fashion district to find someone to make the shirt. Shipped from his third bedroom. Early marketing was radio and airline magazines. First store was a SoHo pop-up in 2015. Revenue confirmed above $200 million |
+| Peter Middleton | Wythe, NYC, 2019 | The most recent. One piece first, fabric-led, premium | Former fabric researcher at Ralph Lauren. Launched with a Kickstarter for one oxford shirt. Self-funded. Lost half a collection in a warehouse flood and recovered. Store at 59 Orchard Street. Uses custom cloth and Japanese mill goods |
+| Alex Crane | Alex Crane, Brooklyn, 2016 | Built a brand on warm-weather clothing. He is the linen incumbent in my own city, so both a competitor and a teacher | Former bag designer at Jack Spade. Started from his apartment. Sells "breezy clothes", mostly linen |
+
+## Useful for one specific lesson
+
+| Who | Brand | The lesson | What the sources say |
+|---|---|---|---|
+| Lee Moffie and Steven Fisher | State & Liberty, Ann Arbor, 2015 | Fit for a body type nobody served, with no outside money | Started with $7,000 and no fashion experience. Self-funded. Over 30 stores. Used pop-ups on purpose before stores |
+| Michael Maher | Taylor Stitch, San Francisco | Pre-order as the business model | Its Workshop is an in-house crowdfunding page. Customers pre-order for about 20% off, and funded styles get made. Over 95% of styles shown were produced |
+| Ethan Glenn | Every Other Thursday | Creator first, brand second, each drop paying for the next | Began as a mood board. Twenty hats sold out in minutes. Never took investment. The site sat empty between drops for the first two years |
+| Weston Jon Bouchér | Weston Jon Bouchér, San Diego, 2019 | Getting past factory minimums | A model for ten years before founding. Most factories wanted 2,000 to 4,000 units a style. One agreed to 300 to 600, which made the brand possible. No investors |
+
+Already studied in depth in `brand-study/`: Sara Blakely (Spanx), Andy Dunn (Bonobos), Ryan Bartlett (True Classic), Ben Francis (Gymshark) and the rest. Kevin Lavelle of Mizzen+Main is in `research/`.
+
+## What they have in common
+
+- Almost all were outsiders. Not knowing the rules shows up again and again as the reason they tried.
+- One product first, made well, before any range.
+- Self-funded or friends and family. Nobody here started with venture money.
+- Several learned the trade on foot in the Garment District.
+- Pre-orders, Kickstarter or drop-funds-the-next-drop paid for early production in at least four of the nine.
+- In-person selling came early for UNTUCKit, State & Liberty and Corridor.
+
+## How to use this list
+
+1. **Listen first.** Most have long interviews: Riccobono on How I Built This and NRF's Retail Gets Real, Middleton on HandCut Radio and Blamo, Burmeister with Om Malik and on Hypebeast Radio, Maher on several podcasts.
+2. **Visit.** Corridor and Wythe have stores in Manhattan. Both sell overshirts and jackets, so the visit doubles as comp research.
+3. **Then reach out**, with one specific question each, once I know their story well enough not to ask what they have already answered in public.
+
+## Still to find
+
+- Founders of big-guy or extended-size menswear who made it work.
+- South Asian founders of global menswear or lifestyle brands.
+- Anyone who launched a jacket-first brand in the last three years.
+- Revenue or unit numbers for Corridor, Wythe, Outlier and Alex Crane.
+
+## Sources
+
+- Corridor: gearpatrol.com/style/a136930/corridor-nyc-factory-tour, now.tufts.edu/2019/02/04/good-fit-fashion, brooklynnavyyard.org (Corridor NYC listing), corridornyc.com/pages/our-story
+- Outlier: om.co/2017/10/23/abe-burmeister-2, highsnobiety.com/p/outlier-10th-anniversary-pop-up-interview, complex.com/style/2014/12/outelier-profile-fast-company
+- UNTUCKit: untuckit.com/blogs/style/off-the-cuff-chris-riccobono, untuckit.com/blogs/untucked/10-year-anniversary, uschamber.com/co/good-company/the-leap/untuckit-growth-and-innovation, yotpo.com/loyalty-program-examples/untuckit
+- Wythe: permanentstyle.com (Wythe: Tasteful and accessible Americana), handcutradio episode 53, discobrands.co/brands/wythe
+- Alex Crane: alexcrane.co/pages/about, acontinuouslean.com/2016/07/28/unsinkable-alex-crane
+- State & Liberty: uschamber.com/co/good-company/growth-studio/founded-state-and-liberty-2015-menswear, Wikipedia
+- Taylor Stitch: taylorstitch.com/workshop, glossy.co (Taylor Stitch and sustainability)
+- Every Other Thursday: shopify.com/blog/how-ethan-glenn-built-every-other-thursday-without-chasing-algorithms
+- Weston Jon Bouchér: practicalecommerce.com/from-model-to-menswear-founder

@@ -77,6 +77,8 @@ The fabric hunt is the likeliest thing to slip. The first real heat wave of the 
 
 Learning and research:
 
+- **Important:** keep looking for people who did this and went zero to one successfully. First nine are in `founders.md`. Listen to their interviews, visit Corridor and Wythe, then reach out.
+
 - Study D2C unit economics. Marked important. Then fill in the worksheet in `business/operations.md` once the first quotes are in: cost to make and receive each garment, marketing, fulfilment, returns, overhead, and my price against similar products.
 - Study how newer brands use social media, and how much of their growth was organic against paid. My note names "glowie" as one to look at. The three in `brand-study/cases/new-era-brands.md` are a start.
 - Check Reddit for fashion communities, and add them to the reader when I build my personal agent. The reader is part of that agent: Substacks and other reading that I print out to stay on the cutting edge, curated by the agent.
