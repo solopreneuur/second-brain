@@ -61,7 +61,35 @@ Already studied in depth in `brand-study/`: Sara Blakely (Spanx), Andy Dunn (Bon
 2. **Visit.** Corridor and Wythe have stores in Manhattan. Both sell overshirts and jackets, so the visit doubles as comp research.
 3. **Then reach out**, with one specific question each, once I know their story well enough not to ask what they have already answered in public.
 
+## Wider filter: D2C consumer brands outside clothing (25 Dec)
+
+My words: "dont call it cpg but it might as well be for other d2c brands that are in cpg". When looking for zero-to-one founders I can also look for good ones in that space, "cause essentially it seems like the activities are all the same, like especially if ur in a category where youre creating something new ish but not changing user behavior thats the most similar I see".
+
+My two examples:
+
+- **Similar:** my friend's skincare company. A new-ish product in a category people already buy, used the way they already use it.
+- **Way different:** my other friend's IBS supplement made with breast milk. A new kind of product that asks people to do something unfamiliar.
+
+So the filter is now: founders who built a proper D2C consumer brand from zero, in clothing or not, where the product is new-ish and the customer's behavior stays the same.
+
+First person to talk to under this filter: my friend with the skincare company. Already reachable.
+
+Where a non-clothing founder can and cannot help (Claude's read, mine to confirm):
+
+| They can teach | They cannot teach |
+|---|---|
+| Positioning and naming a category | Fit, sizing and grading |
+| Brand, content and creator marketing | Samples, pattern makers, fabric |
+| The D2C funnel: waitlist, launch, cost to win a customer | Returns at clothing levels, mostly for size |
+| Working with a manufacturer and its minimums | Stock split across sizes and colours |
+| Pop-ups, retail and wholesale timing | Seasons |
+| Fulfilment, packaging, customer service | |
+
+One real difference to keep in mind: consumables get bought again every month, so those founders can lose money on the first order and earn it back. A jacket is bought once. Advice that leans on repeat purchase does not carry over unless the range grows.
+
 ## Still to find
+
+- Good zero-to-one founders of D2C consumer brands outside clothing that fit the filter above.
 
 The filter is one thing only: founders who built a proper brand from zero. Not founders picked for being big-guy brands or for being South Asian. I said those are not necessary people to meet (25 Dec).
 

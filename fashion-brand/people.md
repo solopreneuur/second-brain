@@ -51,6 +51,13 @@ Sara Blakely: "will gun hard for her".
 | Chicago fashion coalition guy | Reach out? | Undecided |
 | Daniel Dong | Look into him | Not looked into |
 
+## Founders I already know
+
+| Who | My note | Status |
+|---|---|---|
+| My friend with a skincare company | A D2C brand whose zero-to-one activities look the same as mine. Worth a one-on-one (`founders.md`) | Not asked yet |
+| My friend doing an IBS supplement with breast milk | A founder too, but his path is "way diff": a new kind of product | For contrast, not a model |
+
 ## To talk to (no reason written)
 
 | Who | My note | Status |
