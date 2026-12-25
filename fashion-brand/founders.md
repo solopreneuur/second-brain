@@ -4,6 +4,25 @@ My task, 24 Dec 2026: "start looking for people who did this and went 0 to 1 act
 
 First pass, found by search on 24 Dec 2026. These are people closer to my exact situation than the 21 in `brand-study/`: outsiders, one product first, self-funded, many of them in New York. None is contacted and none is a connection yet. For people I already have a route to, see `people.md`.
 
+Why I want this (my words, 24 Dec): executing and starting the brand "is known steps that I need to execute and a bit diff from a startup in that way but doing this the way right and having a 1 on 1 with them would be good. If I want this to be proper and not some mini lifestyle type fake little dropshipper business".
+
+So the goal is one-on-one conversations with founders who built a proper brand, not reading about them.
+
+## Who to ask for a one-on-one, in order
+
+Ranked by two things: how proper the business became, and how likely a founder at that size is to answer.
+
+1. **Lee Moffie or Steven Fisher, State & Liberty.** A real business built from $7,000 with no outside money and over 30 stores, by two outsiders. Big enough to be proper, small enough to answer.
+2. **Dan Snyder, Corridor.** My exact path in my own city. Has a store I can walk into.
+3. **Peter Middleton, Wythe.** The most recent start, in New York, with a store on Orchard Street.
+4. **Chris Riccobono, UNTUCKit.** The biggest outcome here and the best match on naming a category. Hardest to reach cold; he does a lot of interviews, so a sharp question that those do not answer is the way in.
+5. **Abe Burmeister or Tyler Clemens, Outlier.** The fabric-first lesson, and they are in Williamsburg.
+6. **Michael Maher, Taylor Stitch.** For the pre-order model specifically.
+
+Warm routes to check first: Cray Stevenson and Ez (both run or are starting brands), and whether the C&A, Tommy Hilfiger or Supreme connections know any of these founders.
+
+What a one-on-one is for: the steps are known, so do not spend the hour on them. Ask for the judgment calls. What nearly killed it in the first two years. How much cash sat in stock. What they would not make first again. When to stop doing it all alone. What separates a brand that becomes real from one that stays a side project.
+
 How "successful" is judged here: still running years later, with stores or stockists, and funded by the business. Revenue is only stated where a source gives it. Most are private and do not publish numbers.
 
 ## Closest to my path, and in New York
