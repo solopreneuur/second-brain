@@ -89,6 +89,7 @@ Learning and research:
 People:
 
 - Work through `people.md`. Texted on 24 Dec: Tina Ma, Ez, Annie, Naomi, Eric (conversation started), Tamer. The C&A connection through my friend's mom is in progress. Still to reach: the girl from the walk and the rest.
+- Juzu: connect after the holidays. Her zero-to-one in skincare for my questions, the AI side from me.
 - Sara Blakely route: write the pitch now, in her language, my story against hers. Try for an intro through Eileen. Mail samples once the prototype exists.
 - Jayden Kang: got the LA designer's contact (24 Dec). Message him the moment I am back from Chicago, once I have a bit more to show. Willing to fly to LA for it.
 

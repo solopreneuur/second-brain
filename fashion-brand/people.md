@@ -55,7 +55,7 @@ Sara Blakely: "will gun hard for her".
 
 | Who | My note | Status |
 |---|---|---|
-| My friend with a skincare company | A D2C brand whose zero-to-one activities look the same as mine. Worth a one-on-one (`founders.md`) | Not asked yet |
+| Juzu | CPG founder doing skincare. A D2C brand whose zero-to-one activities look the same as mine, so worth a one-on-one (`founders.md`). I will work with her on the AI side, since she is still learning as well. Also the person to ask about orders and shipping | Will connect after the holidays |
 | Freddy's friend in Chicago | Had a fashion brand but no money to do anything with it. Reached through Freddy | Added 25 Dec. Not contacted |
 | My friend doing an IBS supplement with breast milk | A founder too, but his path is "way diff": a new kind of product | For contrast, not a model |
 
@@ -84,7 +84,7 @@ Sara Blakely: "will gun hard for her".
 | Annie | Website and design. She will need a brand guide from me | Texted 24 Dec about website and design. Waiting |
 | Nat | Knows male models. I will need a clothing photographer and models | Not contacted |
 | Jeffrey | A signed model in NYC, so also a lead for the shoot: models, and the photographers and stylists he has worked with | Talking since 24 Dec |
-| Juzu | Talk about the challenges of orders and shipping, if any | Not contacted |
+| Juzu | Talk about the challenges of orders and shipping, if any. Full entry under Founders I already know | Will connect after the holidays |
 | The guy who lived in Vietnam | His website design was incredible. Text him and ask how he did it | Not contacted |
 
 ## The Sara Blakely route
