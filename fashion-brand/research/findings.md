@@ -50,10 +50,12 @@ What it means:
 
 Full note: `notes/2026-12-26-menswear-growth.md`.
 
-- Men's is the faster-growing half of a slow market. US clothing grows about 1 to 4% a year, mostly from price.
-- Households headed by someone under 25 spent $575 on men's clothing in 2024, against $199 in 2020 and never more than $303 between 1986 and 2010 (BLS). The youngest men are spending far more than before.
-- Households headed by a 25 to 34 year old spent $389 in 2024 and $405 in 1992. My core buyer is flat for thirty years and pulled back in 2025.
-- So growth comes from taking share, and the fastest-growing buyers are younger and pay less per item.
+- Yes, and faster than in the past. US spending on men's and boys' clothing was $153bn in 2025 (BEA, official). It was flat through the 2000s, grew about 3% a year in the 2010s and about 5% a year since 2019. That is $40bn more a year than in 2019.
+- 2025 grew 6.4% in dollars and 5.5% after inflation, so it was more clothes, not just higher prices.
+- Men's and women's have grown at about the same rate since 2019. Men's grew faster in the 2010s.
+- The youngest men are spending far more: households headed by someone under 25 spent $575 on men's clothing in 2024, against $199 in 2020 and never more than $303 between 1986 and 2010 (BLS survey, noisy by age).
+- The one weak spot: households headed by a 25 to 34 year old spent $389 in 2024 and $405 in 1992. Flat, in a survey with small age samples.
+- Syndicated estimates (Euromonitor, Statista) show slower growth of 1 to 2%. They do not reconcile with the official data. Use BEA.
 
 ## Who has it worst
 

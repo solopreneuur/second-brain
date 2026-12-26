@@ -2,9 +2,44 @@
 
 Asked 26 Dec 2026. My hypothesis: it should be an uptrend from the past, especially in the US and in the younger generation.
 
-Short answer: half right. Menswear is the faster-growing half of a slow market, and the youngest men are spending much more than they used to. But the whole market grows only a few percent a year, mostly from price, and my core age group of 25 to 34 has been flat for thirty years.
+Short answer, corrected the same day with official data: my hypothesis is right. US spending on men's and boys' clothing was $153bn in 2025 and has grown about 5% a year since 2019, after a flat decade in the 2000s and about 3% a year in the 2010s. The youngest men are spending much more than they used to. The one weak spot is households aged 25 to 34, which look flat in the survey data.
 
-## The best data: what households spend on men's clothing
+Claude's first answer called the tailwind "small" and the market "slow", leaning on syndicated estimates (Euromonitor, Statista). I asked "how small are we talking" and for better sources. The government accounts below are the better source, and they show faster growth than those estimates.
+
+## The official number: total US spending on men's and boys' clothing
+
+US Bureau of Economic Analysis, personal consumption expenditures, the national accounts. Billions of dollars. Clothing only, no footwear. Includes boys. Series DMBCRC1A027NBEA, revision of 30 Sep 2026, read 26 Dec 2026.
+
+| Year | Men's and boys' | Change | Change after inflation | Women's and girls' |
+|---|---|---|---|---|
+| 2000 | 85.9 | | | 132.7 |
+| 2010 | 83.7 | | | 149.2 |
+| 2019 | 112.7 | | | 185.0 |
+| 2020 | 96.1 | -14.8% | -10.7% | 160.8 |
+| 2021 | 125.7 | +30.8% | +27.5% | 210.4 |
+| 2022 | 134.1 | +6.7% | +1.2% | 222.1 |
+| 2023 | 139.5 | +4.0% | +0.6% | 231.8 |
+| 2024 | 144.0 | +3.2% | +1.8% | 240.5 |
+| 2025 | 153.1 | +6.4% | +5.5% | 254.8 |
+
+Growth a year, by period:
+
+| Period | Men's, in dollars | Men's, after inflation | Women's, in dollars |
+|---|---|---|---|
+| 2000 to 2010 | -0.3% | +1.2% | +1.2% |
+| 2010 to 2019 | +3.4% | +2.7% | +2.4% |
+| 2019 to 2025 | +5.2% | +3.7% | +5.5% |
+
+What it shows:
+
+- **It is an uptrend from the past.** Men's spending went nowhere for a decade (2000 to 2010), grew about 3% a year in the 2010s, and about 5% a year since 2019.
+- **How big:** $40bn more a year is spent on men's and boys' clothing in 2025 than in 2019. About $7bn has been added each year since 2021.
+- **It is not only price.** 2022 and 2023 were mostly price rises. 2025 was mostly more clothes: up 5.5% after inflation.
+- **Men against women:** men's grew faster in the 2010s (3.4% against 2.4%). Since 2019 they have grown about the same. Men's is a steady 37 to 38% of the two combined.
+
+Why this differs from the estimates below: BEA measures all consumer spending on the category from the national accounts. Euromonitor's "1% value growth in 2025" is for apparel and footwear together and uses its own retail tracking. The two do not reconcile, and I have not found out why. BEA is the official figure. The 2025 number is still open to revision.
+
+## Spending by age: what households spend on men's clothing
 
 US Bureau of Labor Statistics, Consumer Expenditure Survey, "Apparel, men, 16 and over", dollars per household a year, by age of the head of household. Not adjusted for inflation. Pulled from FRED on 26 Dec 2026.
 
@@ -24,7 +59,9 @@ Longer view:
 
 Caveats: the survey's age groups are small samples, so single years jump around. It counts by household, not by man. It is spending on men's clothing in that household, whoever buys it.
 
-## The market as a whole
+## The market as a whole: syndicated estimates
+
+These are the figures the first answer leaned on. They run lower than the official data above.
 
 - Mintel (US Adult Clothing Market Report 2025): the US clothing market was projected to grow 3.9% to $316bn in 2025, slowing in 2026. Women's is the bigger segment; men's is the faster-growing one.
 - Euromonitor (Apparel and Footwear in the US, Jan 2026): 2025 saw a marginal rise in volume and 1% growth in value.
@@ -32,7 +69,7 @@ Caveats: the survey's age groups are small samples, so single years jump around.
 - The State of Fashion 2027: US fashion up 1 to 3% in 2027.
 - Menswear growing faster than womenswear is a long-running pattern. Euromonitor figures cited in 2018 show it pulling ahead around 2009 and consistently since 2016.
 
-So the pie grows slowly, and most of the growth is higher prices, not more clothes.
+These describe a slow market. The government accounts describe a faster one. Where they disagree, use BEA.
 
 ## The young
 
@@ -42,9 +79,9 @@ So the pie grows slowly, and most of the growth is higher prices, not more cloth
 
 ## What it means for the brand
 
-1. **The tailwind is real but small.** Men's is where the growth is, and the youngest men are the ones driving it.
+1. **The tailwind is real and not small.** About $7bn a year of new spending on men's and boys' clothing, and the youngest men are spending far more than any earlier group their age.
 2. **My core buyer is not the growing one.** Men 25 to 34 are flat and pulled back in 2025. The growth is in men under 25, who pay less per item. That is the same price tension already noted: $245 leans older.
-3. **Growth has to come from taking share.** In a market growing 1 to 4% a year, a new brand grows by pulling spend away from something else. For me that something is linen and the tee.
+3. **A new brand still grows by taking share.** Even at 5% a year, my first customers come from spend that would have gone to something else. For me that something is linen and the tee. The growing market makes that easier, it does not replace it.
 4. **One encouraging detail:** when 25 to 34 year olds pulled back, Buck Mason still gained with them. A well-made classic at a fair premium was what they kept buying.
 
 ## Not found
@@ -55,6 +92,7 @@ So the pie grows slowly, and most of the growth is higher prices, not more cloth
 
 ## Sources
 
+- fred.stlouisfed.org/data/DMBCRC1A027NBEA (men's and boys', dollars), DMBCRA3A086NBEA (men's and boys', quantity index), DWGCRC1A027NBEA and DWGCRA3A086NBEA (women's and girls'). Source: US Bureau of Economic Analysis
 - fred.stlouisfed.org series CXUMENSLB0402M (under 25), CXUMENSLB1607M (born 1997 or later), CXUMENSLB0403M (25 to 34), CXUMENSLB0101M (all)
 - store.mintel.com/report/us-adult-clothing-market-report
 - researchandmarkets.com/reports/2626658/apparel_and_footwear_in_the_us (Euromonitor)
