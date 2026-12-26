@@ -39,6 +39,28 @@ What it shows:
 
 Why this differs from the estimates below: BEA measures all consumer spending on the category from the national accounts. Euromonitor's "1% value growth in 2025" is for apparel and footwear together and uses its own retail tracking. The two do not reconcile, and I have not found out why. BEA is the official figure. The 2025 number is still open to revision.
 
+## Cross-check: three government sources, three methods
+
+Done the same day, after I set the rule that no finding comes back on one source.
+
+| Source | How it measures | What it covers | 2019 to 2025 | 2025 alone |
+|---|---|---|---|---|
+| BEA national accounts | All consumer spending, built from many inputs | Men's and boys' clothing, every channel | +35.8%, or 5.2% a year | +6.4% |
+| Census Bureau retail trade survey | Sales reported by retailers | Clothing stores only, men's and women's together. Leaves out online-only sellers, department stores and big-box stores | +17.9%, or 2.8% a year ($188.5bn to $222.2bn) | +7.8% |
+| BLS consumer expenditure survey | Households report what they spent | Men's clothing, age 16 and over, per household | 2020 to 2024: +56% ($240 to $374). BEA over the same years: +50% | not out yet |
+
+Where all three agree:
+
+- The direction is up.
+- Growth since 2019 is faster than in the 2010s. Census clothing stores grew 2.2% a year from 2010 to 2019 and 2.8% a year since. BEA went from 3.4% to 5.2%.
+- 2025 was a strong year: up 6 to 8%.
+
+Where they differ: the size. 2.8% a year for the store channel, 5.2% a year for all spending. The gap is expected, because clothing stores have been losing share to online and big-box sellers that the Census store series leaves out. BEA is the fuller measure.
+
+Honest range: men's clothing spending has grown about 3 to 5% a year since 2019, with BEA's 5% the best single estimate of the total.
+
+One trap avoided: the Census series for men's clothing stores alone was about $9bn in 2019 and was discontinued in 2021. That is a small, shrinking kind of shop, not a measure of what men spend.
+
 ## Spending by age: what households spend on men's clothing
 
 US Bureau of Labor Statistics, Consumer Expenditure Survey, "Apparel, men, 16 and over", dollars per household a year, by age of the head of household. Not adjusted for inflation. Pulled from FRED on 26 Dec 2026.
@@ -93,6 +115,7 @@ These describe a slow market. The government accounts describe a faster one. Whe
 ## Sources
 
 - fred.stlouisfed.org/data/DMBCRC1A027NBEA (men's and boys', dollars), DMBCRA3A086NBEA (men's and boys', quantity index), DWGCRC1A027NBEA and DWGCRA3A086NBEA (women's and girls'). Source: US Bureau of Economic Analysis
+- fred.stlouisfed.org/data/MRTSSM4481USS (retail sales, clothing stores, seasonally adjusted, monthly; summed by year). Source: US Census Bureau
 - fred.stlouisfed.org series CXUMENSLB0402M (under 25), CXUMENSLB1607M (born 1997 or later), CXUMENSLB0403M (25 to 34), CXUMENSLB0101M (all)
 - store.mintel.com/report/us-adult-clothing-market-report
 - researchandmarkets.com/reports/2626658/apparel_and_footwear_in_the_us (Euromonitor)

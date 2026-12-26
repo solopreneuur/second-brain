@@ -51,6 +51,7 @@ What it means:
 Full note: `notes/2026-12-26-menswear-growth.md`.
 
 - Yes, and faster than in the past. US spending on men's and boys' clothing was $153bn in 2025 (BEA, official). It was flat through the 2000s, grew about 3% a year in the 2010s and about 5% a year since 2019. That is $40bn more a year than in 2019.
+- Cross-checked against two other government sources with different methods (Census retail sales, BLS household survey). All three show growth, faster than the 2010s, and a strong 2025. They differ on size: about 3% a year for clothing stores alone, about 5% for all spending. Honest range: 3 to 5% a year.
 - 2025 grew 6.4% in dollars and 5.5% after inflation, so it was more clothes, not just higher prices.
 - Men's and women's have grown at about the same rate since 2019. Men's grew faster in the 2010s.
 - The youngest men are spending far more: households headed by someone under 25 spent $575 on men's clothing in 2024, against $199 in 2020 and never more than $303 between 1986 and 2010 (BLS survey, noisy by age).

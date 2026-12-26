@@ -53,6 +53,8 @@ Newest at the bottom. Quotes are my own words from the session.
 
 - New important task: "start looking for people who did this and went 0 to 1 actually successfuly". First list is in `founders.md`.
 
+- 26 Dec: sourcing standard locked in. Triple-check every finding, never one source, highest-quality sources, validated across multiple rich sources. Set after Claude called menswear growth "small" from research-firm estimates and the government data showed about 5% a year. "I FUCKING KNEW IT."
+
 ## Dropped or corrected along the way
 
 - Small meetup advice, event logistics: not wanted.

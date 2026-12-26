@@ -44,6 +44,20 @@ Started 20 Dec 2026. Filed here 24 Dec 2026 from one long Claude session, so not
 - `reflections/entries/2026-12-20-pasted-jacket-idea-notes.md` and `2026-12-22-pasted-brand-idea-notes-v2.md`: the original idea notes.
 - `reflections/entries/` 12-21 and 12-22 entries: the friction about committing, the overcoat lean, studying the greats.
 
+## Sourcing standard (locked in 26 Dec 2026)
+
+My words: "TRIPLE check your sources dont ever just come back with one source it should be the highest quality sources and checked and validated across multiple multiple different RICH sources."
+
+For every research finding in this folder:
+
+1. **Primary sources first.** Government data, company filings, the original study or survey. Research-firm summaries, blogs and news write-ups come second and never stand alone.
+2. **At least three sources, with different methods where possible.** Three write-ups of the same number count as one.
+3. **Check they agree.** If they do, say so. If they do not, show the range and say which is the fuller measure and why.
+4. **Say what each source covers and leaves out.** A number is only as good as its definition.
+5. **Mark anything that could not be cross-checked** as single-source, and do not build a conclusion on it.
+
+The first finding held to this: `research/notes/2026-12-26-menswear-growth.md`. Earlier research in this folder was not all held to it. `research/README.md` says how far to trust each part.
+
 ## Conventions
 
 - One topic per file. Update `current-state.md` whenever a decision changes, and add a line to `decisions.md`.
