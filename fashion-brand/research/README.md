@@ -13,6 +13,7 @@ Read `findings.md` first. It is the combined conclusion.
 | `first-pass-report.md` | The short first report | Superseded by `findings.md`; kept for the record |
 | `reddit.md` | The Reddit thread I pasted (counted by hand), the tool outputs, the prompts | The thread is solid. The tool numbers are unverified |
 | `notes/google_trends.md` | Five years of US Google Trends, pulled through my Chrome | Solid for 2022 to 2025. 2026 is polluted by automated traffic |
+| `notes/2026-12-26-menswear-growth.md` | Whether menswear is growing, by how much, and for which ages | Good. Built on BLS spending data, which is noisy year to year by age |
 | `notes/competitors_first_pass.md`, `competitors_second_pass.md` | Competitor scan with prices, claims, sizes | Medium. Not every site was checked |
 | `notes/cooling_clothing_science.md` | Clothing physics and fabric evidence | Good on principles. Thin on specific fabrics |
 | `notes/who_overheats_most.md` | Body size, sweat, hyperhidrosis, climate | Good. Mostly exercise studies |

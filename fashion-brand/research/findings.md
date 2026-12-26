@@ -46,6 +46,15 @@ What it means:
 - Bigger men: mostly tolerate it (unverified, n=22). Cling and sheerness are their complaints.
 - So linen loses on structure, crease and look, and wins on cooling. My product has to match the cooling to take the customer.
 
+## Is menswear growing (added 26 Dec)
+
+Full note: `notes/2026-12-26-menswear-growth.md`.
+
+- Men's is the faster-growing half of a slow market. US clothing grows about 1 to 4% a year, mostly from price.
+- Households headed by someone under 25 spent $575 on men's clothing in 2024, against $199 in 2020 and never more than $303 between 1986 and 2010 (BLS). The youngest men are spending far more than before.
+- Households headed by a 25 to 34 year old spent $389 in 2024 and $405 in 1992. My core buyer is flat for thirty years and pulled back in 2025.
+- So growth comes from taking share, and the fastest-growing buyers are younger and pay less per item.
+
 ## Who has it worst
 
 - Bigger bodies make more heat and more sweat when moving. Fat adds a small extra rise in core temperature; mass matters most. Soldiers with BMI 30+ had about 1.9 times the odds of severe heat illness.
